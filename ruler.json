@@ -1,0 +1,20 @@
+{
+  "long_sector": [
+    0.358,
+    0.371
+  ],
+  "fine_sector": [
+    0.397,
+    0.434
+  ],
+  "length_mm": 250,
+  "major_mm": 5,
+  "min_prominence": 36,
+  "fine_prominence": 12,
+  "cross_sector": [
+    0.482,
+    0.512
+  ],
+  "source_min_gap": 2,
+  "allow_panorama_anchors": true
+}
